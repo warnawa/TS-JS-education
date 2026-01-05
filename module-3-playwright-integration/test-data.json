@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "username": "testuser1",
+      "email": "testuser1@example.com",
+      "password": "Password123!",
+      "role": "user"
+    },
+    {
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "AdminPass123!",
+      "role": "admin"
+    },
+    {
+      "username": "guest",
+      "email": "guest@example.com",
+      "password": "GuestPass123!",
+      "role": "guest"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999.99,
+      "category": "Electronics",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Mouse",
+      "price": 24.99,
+      "category": "Accessories",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Keyboard",
+      "price": 79.99,
+      "category": "Accessories",
+      "inStock": false
+    }
+  ],
+  "apiEndpoints": {
+    "users": "/api/users",
+    "products": "/api/products",
+    "orders": "/api/orders",
+    "auth": "/api/auth"
+  }
+}
+
